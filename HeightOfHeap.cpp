@@ -22,6 +22,7 @@ using namespace std;
         for(int i=0;i<n;i++){
             cin>>arr[i];
         }
+        
         int height=heapHeight(n,arr);
         cout<<"Height of the heap is: "<<height<<endl;
         return 0;
